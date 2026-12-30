@@ -1,0 +1,12 @@
+{
+  "name": "maximization-local",
+  "description": "Local marketplace for the Maximization plugin.",
+  "owner": { "name": "Maximization contributors" },
+  "plugins": [
+    {
+      "name": "maximization",
+      "source": "./",
+      "description": "Token and context optimization Skills."
+    }
+  ]
+}

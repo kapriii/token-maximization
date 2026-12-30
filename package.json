@@ -1,0 +1,19 @@
+{
+  "name": "maximization",
+  "version": "2.0.0",
+  "description": "Token and context optimization plugin for Claude.",
+  "type": "module",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "claude-5",
+    "fable-5.1",
+    "claude-sonnet-5.5",
+    "claude-opus-5.5",
+    "context-optimization",
+    "token-tracking",
+    "prompt-caching",
+    "skills"
+  ],
+  "license": "MIT"
+}

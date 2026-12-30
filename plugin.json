@@ -1,0 +1,15 @@
+{
+  "name": "maximization",
+  "version": "2.0.0",
+  "description": "Token and context optimization: handoffs, estimates, Skill compression, targeted retrieval, plus /cco cost tracking, hooks and Haiku subagents in Claude Code.",
+  "author": {
+    "name": "Maximization contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "context",
+    "handoff",
+    "skills"
+  ]
+}
